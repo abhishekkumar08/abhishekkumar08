@@ -1,0 +1,48 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="840" height="180" viewBox="0 0 840 180" font-family="'JetBrains Mono','SFMono-Regular',ui-monospace,Menlo,Consolas,monospace">
+<defs>
+<linearGradient id="neon" x1="0" x2="1"><stop offset="0" stop-color="#00e5ff"/><stop offset=".5" stop-color="#8b5cf6"/><stop offset="1" stop-color="#ff2bd6"/></linearGradient>
+<linearGradient id="scan" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#00e5ff" stop-opacity="0"/><stop offset="1" stop-color="#00e5ff" stop-opacity=".1"/></linearGradient>
+<pattern id="grid" width="24" height="24" patternUnits="userSpaceOnUse"><path d="M24 0H0V24" fill="none" stroke="#16233a" stroke-width=".7"/></pattern>
+<filter id="glow" x="-30%" y="-60%" width="160%" height="220%"><feGaussianBlur stdDeviation="3" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge></filter>
+<clipPath id="box"><rect x="1" y="1" width="838" height="178" rx="10"/></clipPath>
+</defs>
+<style>
+.scan{animation:scan 5s linear infinite}@keyframes scan{from{transform:translateY(-80px)}to{transform:translateY(180px)}}
+.blink{animation:blink 1.2s steps(2) infinite}@keyframes blink{50%{opacity:0}}
+.in{opacity:0;animation:in .7s ease-out forwards}@keyframes in{from{opacity:0;transform:translateY(8px)}to{opacity:1;transform:none}}
+@media (prefers-reduced-motion:reduce){.scan,.blink{animation:none}.in{animation:none;opacity:1}}
+</style>
+<g clip-path="url(#box)"><rect width="840" height="180" fill="#05070d"/><rect width="840" height="180" fill="url(#grid)" opacity=".6"/><rect class="scan" width="840" height="80" fill="url(#scan)"/></g>
+<rect x="1" y="1" width="838" height="178" rx="10" fill="none" stroke="#16233a"/>
+<path d="M1 30V11a10 10 0 0 1 10-10h19M810 1h19a10 10 0 0 1 10 10v19M839 150v19a10 10 0 0 1-10 10h-19M30 179H11a10 10 0 0 1-10-10v-19" fill="none" stroke="url(#neon)" stroke-width="2"/>
+<circle class="blink" cx="28" cy="27" r="4" fill="#ff2bd6"/>
+<text x="42" y="31" font-size="12" letter-spacing="2.5" fill="#5f7896">LANGUAGE.MATRIX // PUBLIC REPOS</text>
+<line x1="24" y1="48" x2="816" y2="48" stroke="#16233a"/>
+<defs><clipPath id="grow"><rect x="24" y="60" width="0" height="22" rx="5"><animate attributeName="width" from="0" to="792" dur="1.2s" fill="freeze"/></rect></clipPath></defs>
+<rect x="24" y="66" width="792" height="10" rx="5" fill="#16233a"/>
+<g clip-path="url(#grow)" filter="url(#glow)"><rect x="24.0" y="66" width="341.3" height="10" fill="#00e5ff"/><rect x="367.3" y="66" width="168.6" height="10" fill="#ff2bd6"/><rect x="537.9" y="66" width="156.6" height="10" fill="#8b5cf6"/><rect x="696.5" y="66" width="69.5" height="10" fill="#3dffa2"/><rect x="768.0" y="66" width="39.0" height="10" fill="#ffd23d"/><rect x="809.0" y="66" width="2.0" height="10" fill="#ff7a3d"/><rect x="813.0" y="66" width="1.0" height="10" fill="#4d7cff"/><rect x="813.6" y="66" width="1.0" height="10" fill="#9aa8bd"/></g>
+<g class="in" style="animation-delay:0.40s"><circle cx="33" cy="108" r="5" fill="#00e5ff" filter="url(#glow)"/>
+<text x="46" y="112" font-size="13" fill="#cfe8ff">Python</text>
+<text x="198" y="112" font-size="12" text-anchor="end" fill="#5f7896">43.3%</text></g>
+<g class="in" style="animation-delay:0.46s"><circle cx="231" cy="108" r="5" fill="#ff2bd6" filter="url(#glow)"/>
+<text x="244" y="112" font-size="13" fill="#cfe8ff">JavaScript</text>
+<text x="396" y="112" font-size="12" text-anchor="end" fill="#5f7896">21.5%</text></g>
+<g class="in" style="animation-delay:0.52s"><circle cx="429" cy="108" r="5" fill="#8b5cf6" filter="url(#glow)"/>
+<text x="442" y="112" font-size="13" fill="#cfe8ff">TypeScript</text>
+<text x="594" y="112" font-size="12" text-anchor="end" fill="#5f7896">20.0%</text></g>
+<g class="in" style="animation-delay:0.58s"><circle cx="627" cy="108" r="5" fill="#3dffa2" filter="url(#glow)"/>
+<text x="640" y="112" font-size="13" fill="#cfe8ff">CSS</text>
+<text x="792" y="112" font-size="12" text-anchor="end" fill="#5f7896">9.0%</text></g>
+<g class="in" style="animation-delay:0.64s"><circle cx="33" cy="138" r="5" fill="#ffd23d" filter="url(#glow)"/>
+<text x="46" y="142" font-size="13" fill="#cfe8ff">HTML</text>
+<text x="198" y="142" font-size="12" text-anchor="end" fill="#5f7896">5.2%</text></g>
+<g class="in" style="animation-delay:0.70s"><circle cx="231" cy="138" r="5" fill="#ff7a3d" filter="url(#glow)"/>
+<text x="244" y="142" font-size="13" fill="#cfe8ff">C++</text>
+<text x="396" y="142" font-size="12" text-anchor="end" fill="#5f7896">0.5%</text></g>
+<g class="in" style="animation-delay:0.76s"><circle cx="429" cy="138" r="5" fill="#4d7cff" filter="url(#glow)"/>
+<text x="442" y="142" font-size="13" fill="#cfe8ff">PowerShell</text>
+<text x="594" y="142" font-size="12" text-anchor="end" fill="#5f7896">0.1%</text></g>
+<g class="in" style="animation-delay:0.82s"><circle cx="627" cy="138" r="5" fill="#9aa8bd" filter="url(#glow)"/>
+<text x="640" y="142" font-size="13" fill="#cfe8ff">Other</text>
+<text x="792" y="142" font-size="12" text-anchor="end" fill="#5f7896">0.3%</text></g>
+</svg>
